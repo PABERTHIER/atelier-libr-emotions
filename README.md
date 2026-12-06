@@ -165,6 +165,7 @@ Use [artwork-assets](.agents/skills/artwork-assets/SKILL.md) and the [naming map
 Physical painting measurements are authored content, separate from raster pixel dimensions.
 All public source images are registered in the typed [dimension catalog](app/data/imageDimensions.ts).
 Every rendered image requires nonempty localized alt text.
+The locally served Nunito font is accompanied by its [copyright and license notice](public/licenses/nunito.txt).
 
 ## Deploy On Vercel
 
