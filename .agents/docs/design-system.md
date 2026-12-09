@@ -106,7 +106,7 @@ The footer remains the white language/copyright row, wrapping at enlarged text.
 Desktop distributes the two controls with `space-between` inside the safe-area gutters instead of clustering them at the center.
 Compact screens retain centered controls with a 24px gap and wrap naturally when needed.
 Header/main/menu safe-area insets add to their normal spacing; footer side padding uses the larger horizontal inset on both sides to remain centered.
-Footer bottom padding adds the home-indicator inset rather than replacing the normal breathing room.
+Footer bottom padding uses the larger of its normal spacing and the home-indicator inset, preserving clearance without stacking both values.
 Desktop menu panels use a responsive grid, independent vertical scrolling and explicit close controls.
 Their close header is outside the scrolling content, so focused links cannot slip underneath it.
 The mobile native dialog separates its persistent close header from scrollable accordion content.

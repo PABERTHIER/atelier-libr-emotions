@@ -27,7 +27,7 @@ const year = new Date().getFullYear()
     #{$shell-gutter} +
       max(env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px))
   );
-  padding-bottom: calc(#{$space-4} + env(safe-area-inset-bottom, 0px));
+  padding-bottom: max(#{$space-4}, env(safe-area-inset-bottom, 0px));
   border-top: 1px solid var(--color-border);
   background: var(--color-surface);
   box-shadow: 0 -2px 8px rgba($primary-text-color, 0.08);
@@ -54,7 +54,7 @@ const year = new Date().getFullYear()
     justify-content: space-around;
     column-gap: $space-24;
     padding-top: $space-8;
-    padding-bottom: calc(#{$space-8} + env(safe-area-inset-bottom, 0px));
+    padding-bottom: max(#{$space-8}, env(safe-area-inset-bottom, 0px));
   }
 }
 </style>
